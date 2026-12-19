@@ -1,0 +1,6 @@
+{
+  "name": "Preview Maker",
+  "description": "Import a video, trim start and duration, apply the 12-clip hue, mirror, flip, pitch-shift, and TVSim preview pipeline, and export to Previews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

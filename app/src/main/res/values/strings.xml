@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Preview Maker</string>
+    <string name="tagline">Preview 1280 · Hue, Pitch &amp; TVSim Studio</string>
+    <string name="tab_studio">Studio</string>
+    <string name="tab_pipeline">Pipeline</string>
+    <string name="tab_exports">Exports</string>
+    <string name="import_video">Import Video</string>
+    <string name="replace_video">Replace</string>
+    <string name="import_hint">Select any clip from your gallery or files using Android Photo Picker.</string>
+    <string name="pick_video_button">Choose Video</string>
+    <string name="browse_files_button">Files</string>
+    <string name="trim_section_title">Trim Source (0v)</string>
+    <string name="start_label">Start (s)</string>
+    <string name="duration_label">Duration (e)</string>
+    <string name="process_preview">Process Preview</string>
+    <string name="cancel_processing">Cancel</string>
+    <string name="download_video">Download to Previews</string>
+    <string name="save_custom_location">Save As…</string>
+    <string name="share_video">Share</string>
+    <string name="open_video">Play</string>
+    <string name="tvsim_source_title">TVSim Displacement Map</string>
+    <string name="tvsim_remote_label">Use uploaded TVSim map</string>
+    <string name="tvsim_remote_hint">Bundled from tv_sim_displacement_map_9dfbe04e.mov (19.98s · 600 frames) for frame-accurate offline displacement, with analog CRT sync shader fallback.</string>
+    <string name="tvsim_mode_bundled">Uploaded Map</string>
+    <string name="tvsim_mode_procedural">CRT Synth</string>
+    <string name="tvsim_mode_off">Off</string>
+    <string name="pipeline_title">Concatenation Recipe</string>
+    <string name="pipeline_subtitle">1v · 2v · 3v · 2v · 5v · 6v · 7v · 8v · 9v · 10v · 7v · 8v</string>
+    <string name="exports_title">Saved Previews</string>
+    <string name="exports_empty">Processed videos you download will appear here and in your device Previews folder.</string>
+    <string name="download_dir_display">storage/emulated/0/Previews</string>
+    <string name="saved_success">Saved to Previews</string>
+</resources>
